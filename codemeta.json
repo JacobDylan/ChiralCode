@@ -1,0 +1,45 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "ChiralCode",
+  "description": "ChiralCode is an inverse-aware symbolic regression tool for engineers and researchers who need equations that work in both directions: forward, to predict a response from its inputs, and backward, to solve for a chosen input given the response, as in design. It uses Gene Expression Programming (GEP), an evolutionary algorithm that evolves populations of candidate closed-form equations. Users flag one or more inputs as inversible, and the search then adds an inverse-error term to the fitness, computed either by solving each candidate equation symbolically for the variable and scoring the recovered values, or by a cheaper finite-difference estimate of the equation's sensitivity to it. The final equation is selected only from candidates in which each inversible variable appears exactly once, so it can be rearranged in closed form, and an optional quality gate further requires a healthy conditioning ratio and a response-shuffle test, rejecting equations whose apparent invertibility comes from correlations among the inputs rather than from the response. Every result is a readable equation, reported together with its rearranged inverse form, recovery accuracy and coverage. Users can upload their own spreadsheet or CSV data, choose response, feature and inversible columns, apply feature selection, scaling and outlier removal, and configure a full grid search over GEP settings. An Equation Building tab decomposes a discovered equation into additive terms and refits their coefficients, a downloadable HTML report records the equations, fit statistics, plots and every setting used, and per-run JSON/CSV artifacts support tracking experiments. The tool ships with two synthetic reinforced concrete beam shear datasets (deep and slender beams) generated from stated closed-form models, so users can try the workflow immediately.",
+  "license": "https://spdx.org/licenses/BSD-3-Clause",
+  "codeRepository": "https://github.com/JacobDylan/ChiralCode",
+  "dateCreated": "2026-11-28",
+  "dateModified": "2026-11-28",
+  "datePublished": "2026-11-28",
+  "version": "1.0.0",
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Python",
+    "url": "https://www.python.org"
+  },
+  "runtimePlatform": "Python 3",
+  "operatingSystem": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "applicationCategory": "Scientific/Engineering",
+  "keywords": [
+    "symbolic regression",
+    "gene expression programming",
+    "genetic programming",
+    "inverse design",
+    "inverse problems",
+    "equation inversion",
+    "structural engineering",
+    "reinforced concrete",
+    "equation discovery",
+    "interpretable machine learning"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Jacob",
+      "familyName": "Murphy"
+    }
+  ],
+  "softwareRequirements": "See requirements.txt (Python 3, streamlit, numpy, pandas, scipy, scikit-learn, sympy, deap, geppy, openpyxl, matplotlib, seaborn)",
+  "readme": "https://github.com/JacobDylan/ChiralCode/blob/main/README.md"
+}

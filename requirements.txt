@@ -1,0 +1,14 @@
+# Pinned below 81 because newer setuptools dropped pkg_resources, which
+# geppy imports at load time.
+setuptools==80.10.2
+deap==1.4.4
+geppy==0.1.3
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+sympy==1.14.0
+openpyxl==3.1.5
+streamlit==1.62.0
+matplotlib==3.11.1
+seaborn==0.13.2
